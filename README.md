@@ -292,6 +292,7 @@ You can find hundreds of high quality packages at:
 - [elm-spa](https://www.elm-spa.dev/) - Framework for making single page apps in Elm.
 - [Elm Land](https://elm.land/) - A framework for building Elm applications.
 - [Spades](https://github.com/rogeriochaves/spades) - Start an Elm SPA ready to the real world.
+- [Jorn](https://github.com/bazylhorsey/jorn) - Write your UI once in Elm and run it in the browser, on a server, or as a static site with hydration.
 
 ---
 
